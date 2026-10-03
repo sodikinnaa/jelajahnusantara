@@ -65,8 +65,14 @@ jobs:
           "$bt/apksigner" verify --verbose --print-certs "$apk" >"$RUNNER_TEMP/sig.out" 2>"$RUNNER_TEMP/sig.err"
           echo "--- apksigner stdout ---"; cat "$RUNNER_TEMP/sig.out"
           echo "--- apksigner stderr ---"; cat "$RUNNER_TEMP/sig.err"
-          ks="${ANDROID_USER_HOME:-$HOME/.android}/debug.keystore"
-          ls -l "$ks"
+          # AGP generates the debug keystore per run; its directory varies by AGP/env.
+          mapfile -t found < <(find "$HOME" ${ANDROID_USER_HOME:+"$ANDROID_USER_HOME"} -name debug.keystore -type f 2>/dev/null | sort -u)
+          printf 'debug keystore candidate: %s\n' "${found[@]}"
+          if ((${#found[@]} != 1)); then
+            echo "::error::expected exactly one debug.keystore, found ${#found[@]}" >&2
+            exit 1
+          fi
+          ks="${found[0]}"
           listing="$(keytool -list -v -keystore "$ks" -storepass android 2>&1)" \
             || { echo "$listing" >&2; echo "::error::keytool could not read $ks" >&2; exit 1; }
           grep -E '^(Alias name|Entry type|Owner):|SHA256:' <<<"$listing" || true
