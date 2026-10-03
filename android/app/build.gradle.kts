@@ -5,6 +5,17 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// Release signing (upload key) comes only from the environment; see docs/release.md.
+// ANDROID_KEYSTORE_PATH points to a keystore restored from GitHub Secrets on the
+// runner. Without it, release builds fail unless ALLOW_DEBUG_SIGNED_RELEASE=true
+// (CI smoke build only; never published).
+val releaseKeystorePath: String? = System.getenv("ANDROID_KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
+val allowDebugSignedRelease = System.getenv("ALLOW_DEBUG_SIGNED_RELEASE") == "true"
+
+fun requiredEnv(name: String): String =
+    System.getenv(name)?.takeIf { it.isNotEmpty() }
+        ?: throw GradleException("$name is not set (required with ANDROID_KEYSTORE_PATH)")
+
 android {
     namespace = "com.company.eduquest"
     compileSdk = flutter.compileSdkVersion
@@ -39,12 +50,38 @@ android {
         }
     }
 
+    signingConfigs {
+        releaseKeystorePath?.let { path ->
+            create("release") {
+                storeFile = file(path)
+                storePassword = requiredEnv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = requiredEnv("ANDROID_KEY_ALIAS")
+                keyPassword = requiredEnv("ANDROID_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = when {
+                releaseKeystorePath != null -> signingConfigs.getByName("release")
+                allowDebugSignedRelease -> signingConfigs.getByName("debug")
+                else -> null
+            }
         }
+    }
+}
+
+// Fail before any work instead of silently producing unsigned/debug-signed release output.
+gradle.taskGraph.whenReady {
+    val releaseOutput = Regex("^(assemble|bundle|package)\\w*Release$")
+    if (releaseKeystorePath == null && !allowDebugSignedRelease &&
+        allTasks.any { it.project == project && releaseOutput.matches(it.name) }
+    ) {
+        throw GradleException(
+            "Release signing not configured: set ANDROID_KEYSTORE_PATH, ANDROID_KEYSTORE_PASSWORD, " +
+                "ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD (or ALLOW_DEBUG_SIGNED_RELEASE=true for unpublished smoke builds)."
+        )
     }
 }
 

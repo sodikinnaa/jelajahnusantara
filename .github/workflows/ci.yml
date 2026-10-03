@@ -43,8 +43,22 @@ jobs:
           mkdir -p ~/.gradle
           echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g" >> ~/.gradle/gradle.properties
 
+      # Smoke build only (never published); release.yml signs with the upload key.
       - name: Build Android APK (history, release build type, debug-signed)
+        env:
+          ALLOW_DEBUG_SIGNED_RELEASE: "true"
         run: flutter build apk --flavor history --release --dart-define=GAME_ID=history_id
+
+      # Needs android/gradlew + local.properties, which `flutter build apk` above generates.
+      - name: Release build without signing config must fail
+        working-directory: android
+        run: |
+          if out="$(./gradlew -q :app:assembleHistoryRelease :app:bundleHistoryRelease --dry-run 2>&1)"; then
+            echo "::error::release build was allowed without signing config" >&2
+            exit 1
+          fi
+          grep -q "Release signing not configured" <<<"$out" || { echo "$out" >&2; exit 1; }
+          echo "OK: unsigned release build rejected"
 
       - name: Build web
         run: flutter build web --release --dart-define=GAME_ID=history_id

@@ -29,16 +29,40 @@ perbarui `web/web_runtime_assets.json`, `SQLITE3_WASM_SHA256` di `scripts/ci_che
 4. Ulang build untuk tag yang sudah ada: Actions → Release → *Run workflow* → `tag`.
    Aset yang ada di-*clobber*.
 
-Aset rilis: `jelajah-nusantara-<tag>-android-demo-debugsigned.apk`, `jelajah-nusantara-<tag>-web.zip`,
-`apk-verification.txt` (aapt2 badging + apksigner), `SHA256SUMS.txt`. Workflow membaca balik rilis
-dan memverifikasi checksum aset yang terunduh.
+Aset rilis: `jelajah-nusantara-<tag>-android.apk`, `jelajah-nusantara-<tag>-android.aab` (keduanya
+ditandatangani upload key), `jelajah-nusantara-<tag>-web.zip`, `signing-verification.txt`, `SHA256SUMS.txt`.
+Workflow membaca balik rilis, memastikan APK/AAB ada dan tidak kosong, dan memverifikasi checksum aset yang terunduh.
 
 ## Penandatanganan (signing)
-`android/app/build.gradle.kts` masih memakai `signingConfigs.debug` untuk build release. Di CI ini
-berarti debug keystore sementara milik runner → **APK hanya untuk demo**, tidak bisa meng-update
-build lain, tidak layak Play Store. Rilis produksi butuh keputusan pemilik: buat upload keystore,
-simpan sebagai GitHub Secrets, tambahkan `signingConfigs.release`. Jangan commit keystore/`key.properties`
-(sudah di-`.gitignore`). AAB sengaja tidak dirilis karena tidak siap store.
+Build release (APK + AAB) ditandatangani **upload key** dari GitHub Secrets (nama di
+`github-actions-environment.txt`): `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEY_ALIAS`,
+`ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_PASSWORD`.
+
+- `release.yml` gagal di awal bila salah satu secret kosong — **tidak ada fallback ke debug key**.
+  Keystore didekode ke `$RUNNER_TEMP/upload.keystore` (mode 600), path-nya diberikan ke Gradle lewat
+  `ANDROID_KEYSTORE_PATH`, lalu dihapus di langkah `if: always()`. Yang dicetak ke log hanya fingerprint
+  SHA-256 sertifikat publik.
+- `android/app/build.gradle.kts` membaca signing hanya dari environment. Tanpa `ANDROID_KEYSTORE_PATH`,
+  task `assemble/bundle/package*Release` gagal sebelum dijalankan, kecuali `ALLOW_DEBUG_SIGNED_RELEASE=true`
+  (dipakai **hanya** oleh build smoke `ci.yml` yang tidak dipublikasikan; CI juga menguji bahwa build release
+  tanpa signing ditolak). Lokal: `flutter run --release` butuh variabel yang sama atau `ALLOW_DEBUG_SIGNED_RELEASE=true`.
+- Verifikasi CI: APK via `aapt2 dump badging` + `apksigner verify --print-certs`; AAB via bundletool
+  (versi dipin + sha256, `dump manifest`) + `jarsigner -verify` + `keytool -printcert -jarfile`. Sertifikat
+  penanda tangan APK dan AAB harus sama dengan fingerprint upload key di keystore.
+- Asumsi: aplikasi `id.siapdigital.jelajahnusantara` **belum pernah dipublikasikan** di Play; key ini adalah
+  upload key baru untuk Play App Signing. Workflow tidak mempublikasikan ke Play Store.
+- Backup keystore + password disimpan pemilik di luar repositori. Kehilangan upload key berarti harus
+  meminta reset upload key ke Google Play. Jangan commit keystore/`key.properties` (sudah di-`.gitignore`);
+  jangan unggah keystore sebagai Release asset atau Actions artifact.
+
+Mengisi secrets dari file privat (nilai lewat stdin, tidak di command line/log):
+```bash
+gh secret set ANDROID_KEYSTORE_BASE64 < keystore.b64    # base64 -w0 upload.keystore
+gh secret set ANDROID_KEY_ALIAS < alias.txt
+gh secret set ANDROID_KEYSTORE_PASSWORD < store-password.txt
+gh secret set ANDROID_KEY_PASSWORD < key-password.txt
+gh secret list                                          # hanya nama + tanggal
+```
 
 ## Aset yang tidak masuk repositori
 Tetap ada di disk lokal, di-`.gitignore`:

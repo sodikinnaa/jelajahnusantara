@@ -1,0 +1,49 @@
+GITHUB ACTIONS — JELAJAH NUSANTARA
+Repository: https://github.com/sodikinnaa/jelajahnusantara
+Package: id.siapdigital.jelajahnusantara
+
+Simpan nilai sensitif di GitHub Settings > Secrets and variables > Actions > Repository secrets.
+Jangan menyimpan password/keystore di repository atau file TXT yang dipush.
+File ini hanya template NAMA variabel; bukan credential aktual.
+
+SECRETS YANG DIPERLUKAN
+ANDROID_KEYSTORE_BASE64=<isi base64 upload keystore, satu baris>
+ANDROID_KEY_ALIAS=<alias di dalam upload keystore>
+ANDROID_KEYSTORE_PASSWORD=<password keystore>
+ANDROID_KEY_PASSWORD=<password private key untuk alias>
+
+Nama di atas sudah cocok persis dengan .github/workflows/release.yml.
+Cara mengisi (nilai dibaca dari file privat lewat stdin, tidak tampil di command line/log):
+  gh secret set ANDROID_KEYSTORE_BASE64 < keystore.b64      (keystore.b64 = base64 -w0 upload.keystore)
+  gh secret set ANDROID_KEY_ALIAS < alias.txt
+  gh secret set ANDROID_KEYSTORE_PASSWORD < store-password.txt
+  gh secret set ANDROID_KEY_PASSWORD < key-password.txt
+  gh secret list                                             (cek: hanya nama + tanggal)
+Keystore PKCS12: password key sama dengan password keystore (isi kedua secret dengan nilai yang sama).
+
+STATUS
+Upload key dan password belum dibuat; secrets belum diisi. Nilai di atas adalah placeholder, tidak dapat dipakai untuk signing.
+Pembuatan key masih membutuhkan Java/keytool; belum tersedia di PATH lokal saat pemeriksaan terakhir.
+Tanpa keempat secret, workflow Release gagal di langkah "Check signing secrets are configured" (tidak ada fallback debug key).
+
+CONFIG NON-SECRET
+Flutter SDK: 3.38.7
+Java CI: 17
+Flavor: history
+Release awal yang direncanakan: v0.1.0
+Output yang diminta: APK dan AAB, langsung GitHub Releases; bukan Actions artifacts.
+
+TIDAK PERLU DIISI DI SETTINGS
+ANDROID_KEYSTORE_PATH  — diset otomatis oleh workflow (keystore sementara di $RUNNER_TEMP, dihapus di akhir job).
+ALLOW_DEBUG_SIGNED_RELEASE — hanya dipakai build smoke ci.yml; JANGAN dijadikan secret/variable untuk Release.
+Bundletool: 1.18.3 (dipin + sha256 di release.yml).
+
+GITHUB_TOKEN
+Disediakan otomatis oleh GitHub Actions. Jangan membuat/memasukkan token manual ke file ini.
+Workflow release memerlukan permissions: contents: write.
+
+CATATAN
+- Nama secret harus cocok persis dengan workflow signing yang akan disiapkan.
+- Keystore dan password harus disimpan sebagai backup privat yang aman; hilangnya key dapat menghambat update aplikasi.
+- AAB harus signed dengan upload key yang sesuai Play App Signing; debug key bukan untuk upload produksi.
+- File ini tidak mengotorisasi publikasi Play Store atau perubahan pada signing aplikasi yang sudah terbit.
