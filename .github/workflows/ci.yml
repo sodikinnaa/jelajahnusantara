@@ -65,12 +65,19 @@ jobs:
           "$bt/apksigner" verify --verbose --print-certs "$apk" >"$RUNNER_TEMP/sig.out" 2>"$RUNNER_TEMP/sig.err"
           echo "--- apksigner stdout ---"; cat "$RUNNER_TEMP/sig.out"
           echo "--- apksigner stderr ---"; cat "$RUNNER_TEMP/sig.err"
-          want="$(keytool -list -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey \
-            | grep -m1 -E '^\s*SHA256:' | sed -E 's/^\s*SHA256:\s*//' | tr -d ':' | tr 'A-F' 'a-f')"
-          got="$(bash scripts/apksigner_cert_sha256.sh <"$RUNNER_TEMP/sig.out")"
+          ks="${ANDROID_USER_HOME:-$HOME/.android}/debug.keystore"
+          ls -l "$ks"
+          listing="$(keytool -list -v -keystore "$ks" -storepass android 2>&1)" \
+            || { echo "$listing" >&2; echo "::error::keytool could not read $ks" >&2; exit 1; }
+          grep -E '^(Alias name|Entry type|Owner):|SHA256:' <<<"$listing" || true
+          want="$(sed -nE 's/^\s*SHA256:\s*//p' <<<"$listing" | head -n 1 | tr -d ':' | tr 'A-F' 'a-f')"
           echo "keytool debug cert: $want"
+          got="$(bash scripts/apksigner_cert_sha256.sh <"$RUNNER_TEMP/sig.out")"
           echo "parsed apksigner:   $got"
-          [[ "$want" =~ ^[0-9a-f]{64}$ && "$got" == "$want" ]]
+          if [[ ! "$want" =~ ^[0-9a-f]{64}$ || "$got" != "$want" ]]; then
+            echo "::error::apksigner certificate does not match debug keystore" >&2
+            exit 1
+          fi
 
       # Needs android/gradlew + local.properties, which `flutter build apk` above generates.
       - name: Release build without signing config must fail
