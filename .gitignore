@@ -14,6 +14,7 @@ migrate_working_dir/
 .scratch/
 .claude/
 .hermes/
+.hermes-tmp.*
 *.tmp
 *.bak
 .cache/
@@ -80,3 +81,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Release binaries (APK/AAB/web zip + checksums) live on GitHub Releases, not in git
+/dist/
+
+# Siap Digital website source; published from its own repo (sodikinnaa/siapdigital.id)
+/landing-page

@@ -1,0 +1,63 @@
+Aset teks umum
+*
+Periksa kebijakan Metadata dan panduan Pusat Bantuan untuk menghindari masalah umum pada listingan Google Play Store Anda. Tinjau semua kebijakan program sebelum mengirimkan aplikasi Anda.
+
+Jika Anda memenuhi syarat untuk memberikan pemberitahuan awal kepada tim peninjau aplikasi, hubungi kami sebelum listingan Google Play Store Anda dipublikasikan.
+
+Nama aplikasi
+ 
+*
+Aplikasi Anda akan muncul di Google Play seperti berikut.
+Jelajah Nusantara
+ 
+
+17/30
+Teks memiliki 17 karakter dari 30
+Deskripsi singkat
+ 
+*
+Pengguna dapat meluaskan deskripsi untuk melihat selengkapnya.
+ 
+
+0/80
+Teks memiliki 0 karakter dari 80
+Deskripsi lengkap
+ 
+*
+ 
+
+0/4000
+Teks memiliki 0 karakter dari 4000
+Aset visual umum
+*
+Kelola ikon aplikasi, screenshot, dan video untuk mempromosikan aplikasi Anda di Google Play. Tinjau pedoman konten sebelum mengupload aset visual baru. Jika Anda menambahkan terjemahan untuk listingan Google Play Store Anda tanpa aset visual yang dilokalkan, kami akan menggunakan aset visual dari bahasa default Anda.
+
+Ikon aplikasi
+ 
+*
+Ikon aplikasi Anda harus berupa PNG atau JPEG, berukuran hingga 1 MB, memiliki resolusi 512x512 px, dan memenuhi spesifikasi desain dan kebijakan metadata kami
+Gambar fitur
+ 
+*
+Gambar utama Anda harus berformat PNG atau JPEG, berukuran maksimal 15 MB, dan memiliki resolusi 1024x500 piksel. Gambar ini akan digunakan saat Anda memilih untuk mempromosikan aplikasi Anda. Pelajari lebih lanjut
+Video
+Tambahkan video dengan memasukkan URL YouTube. Video ini harus berkategori publik atau tidak publik, iklan harus dinonaktifkan, dan video tidak boleh dibatasi usia.
+https://www.youtube.com/watch?v=
+ 
+
+Aset ponsel
+*
+Screenshot telepon
+ 
+*
+Upload 2-8 screenshot ponsel. Screenshot harus berupa PNG atau JPEG, masing-masing berukuran hingga 8 MB, dengan rasio lebar tinggi 16:9 atau 9:16, dan resolusi tiap sisinya antara 320 px hingga 3840 px
+Agar memenuhi syarat promosi, sertakan minimal 4 screenshot, dengan 3 screenshot yang memiliki rasio lebar tinggi 16:9 atau 9:16 dan minimal berukuran 1080 px.
+Aset tablet
+Screenshot tablet 7 inci
+ 
+*
+Upload hingga delapan screenshot tablet 7 inci Screenshot harus berupa PNG atau JPEG, masing-masing berukuran hingga 8 MB, dengan rasio lebar tinggi 16:9 atau 9:16, dan resolusi tiap sisinya antara 320 px hingga 3840 px
+Screenshot tablet 10 inci
+ 
+*
+Upload hingga delapan screenshot tablet 10 inci Screenshot harus berupa PNG atau JPEG, masing-masing berukuran hingga 8 MB, dengan rasio aspek 16:9 atau 9:16, dan resolusi tiap sisinya antara 1080 px hingga 7680 px

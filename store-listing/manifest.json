@@ -1,0 +1,128 @@
+[
+    {
+        "file": "listing-id.json",
+        "provenance": "Generated text based on specs",
+        "model": "Gemini 3.1 Pro",
+        "size_bytes": 1593,
+        "status": "ready"
+    },
+    {
+        "file": "listing-id.txt",
+        "provenance": "Generated text based on specs",
+        "model": "Gemini 3.1 Pro",
+        "size_bytes": 1447,
+        "status": "ready"
+    },
+    {
+        "file": "icon_512.png",
+        "provenance": "assets/brands/history/app_identity/android/play_store_512.png",
+        "model": "N/A",
+        "size_bytes": 576486,
+        "status": "ready",
+        "dimensions": "512x512"
+    },
+    {
+        "file": "feature_graphic.jpg",
+        "provenance": "Generated and cropped to 1024x500",
+        "model": "Imagen",
+        "size_bytes": 270369,
+        "status": "ready",
+        "dimensions": "1024x500"
+    },
+    {
+        "file": "screenshots/phone/01_home.png",
+        "provenance": "Flutter engine widget test capture (360x640 DPR3)",
+        "model": "Flutter Engine",
+        "size_bytes": 334454,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/phone/02_chapter_map.png",
+        "provenance": "Flutter engine widget test capture (360x640 DPR3)",
+        "model": "Flutter Engine",
+        "size_bytes": 240155,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/phone/03_lesson.png",
+        "provenance": "Flutter engine widget test capture (360x640 DPR3)",
+        "model": "Flutter Engine",
+        "size_bytes": 202576,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/phone/04_result.png",
+        "provenance": "Flutter engine widget test capture (360x640 DPR3)",
+        "model": "Flutter Engine",
+        "size_bytes": 233571,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet7/01_home.png",
+        "provenance": "Flutter engine widget test capture (600x1066.666 DPR1.8)",
+        "model": "Flutter Engine",
+        "size_bytes": 244460,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet7/02_chapter_map.png",
+        "provenance": "Flutter engine widget test capture (600x1066.666 DPR1.8)",
+        "model": "Flutter Engine",
+        "size_bytes": 249282,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet7/03_lesson.png",
+        "provenance": "Flutter engine widget test capture (600x1066.666 DPR1.8)",
+        "model": "Flutter Engine",
+        "size_bytes": 184668,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet7/04_result.png",
+        "provenance": "Flutter engine widget test capture (600x1066.666 DPR1.8)",
+        "model": "Flutter Engine",
+        "size_bytes": 180035,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet10/01_home.png",
+        "provenance": "Flutter engine widget test capture (900x1600 DPR1.2)",
+        "model": "Flutter Engine",
+        "size_bytes": 165311,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet10/02_chapter_map.png",
+        "provenance": "Flutter engine widget test capture (900x1600 DPR1.2)",
+        "model": "Flutter Engine",
+        "size_bytes": 228282,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet10/03_lesson.png",
+        "provenance": "Flutter engine widget test capture (900x1600 DPR1.2)",
+        "model": "Flutter Engine",
+        "size_bytes": 119251,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    },
+    {
+        "file": "screenshots/tablet10/04_result.png",
+        "provenance": "Flutter engine widget test capture (900x1600 DPR1.2)",
+        "model": "Flutter Engine",
+        "size_bytes": 126630,
+        "status": "ready",
+        "dimensions": "1080x1920"
+    }
+]
