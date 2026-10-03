@@ -49,6 +49,29 @@ jobs:
           ALLOW_DEBUG_SIGNED_RELEASE: "true"
         run: flutter build apk --flavor history --release --dart-define=GAME_ID=history_id
 
+      - name: Test apksigner certificate parser (fixtures)
+        run: bash scripts/test_apksigner_cert_sha256.sh
+
+      # Exercises the parser against the runner's real apksigner on the
+      # debug-signed APK, cross-checked with keytool on the (public) debug key.
+      # Full output is printed so build-tools format changes are diagnosable.
+      - name: Verify debug APK signer with real apksigner
+        run: |
+          sdk="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          bt="$(ls -d "$sdk"/build-tools/* | grep -E '/[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n 1)"
+          echo "build-tools: $bt"
+          "$bt/apksigner" --version
+          apk=build/app/outputs/flutter-apk/app-history-release.apk
+          "$bt/apksigner" verify --verbose --print-certs "$apk" >"$RUNNER_TEMP/sig.out" 2>"$RUNNER_TEMP/sig.err"
+          echo "--- apksigner stdout ---"; cat "$RUNNER_TEMP/sig.out"
+          echo "--- apksigner stderr ---"; cat "$RUNNER_TEMP/sig.err"
+          want="$(keytool -list -v -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey \
+            | grep -m1 -E '^\s*SHA256:' | sed -E 's/^\s*SHA256:\s*//' | tr -d ':' | tr 'A-F' 'a-f')"
+          got="$(bash scripts/apksigner_cert_sha256.sh <"$RUNNER_TEMP/sig.out")"
+          echo "keytool debug cert: $want"
+          echo "parsed apksigner:   $got"
+          [[ "$want" =~ ^[0-9a-f]{64}$ && "$got" == "$want" ]]
+
       # Needs android/gradlew + local.properties, which `flutter build apk` above generates.
       - name: Release build without signing config must fail
         working-directory: android

@@ -27,18 +27,19 @@ if [[ "$pkg_line" != "$expect"* ]]; then
 fi
 
 sig="$("$bt/apksigner" verify --verbose --print-certs "$apk")"
-grep -E "Verified using|Signer #1 certificate (DN|SHA-256)" <<<"$sig"
+grep -E "Verified using|Number of signers|Signer #[0-9]+ certificate (DN|SHA-256)" <<<"$sig" || true
 if ! grep -qE 'Verified using v(2|3) scheme.*: true' <<<"$sig"; then
   echo "APK is not signed with APK Signature Scheme v2/v3" >&2
   exit 1
 fi
 
 if [[ -n "$want_cert" ]]; then
-  if grep -q '^Signer #2' <<<"$sig"; then
-    echo "APK has more than one signer" >&2
+  if [[ ! "$want_cert" =~ ^[0-9a-f]{64}$ ]]; then
+    echo "Expected certificate SHA-256 must be 64 lowercase hex chars" >&2
     exit 1
   fi
-  got="$(sed -nE 's/^Signer #1 certificate SHA-256 digest: ([0-9a-f]{64})$/\1/p' <<<"$sig")"
+  # Fails closed on zero/multiple signers or unrecognised/malformed digest lines.
+  got="$(bash "$(dirname "$0")/apksigner_cert_sha256.sh" <<<"$sig")"
   if [[ "$got" != "$want_cert" ]]; then
     echo "APK signer certificate $got does not match expected $want_cert" >&2
     exit 1

@@ -10,6 +10,10 @@ set -euo pipefail
 
 aab="$1" want_id="$2" want_name="$3" want_code="$4" want_cert="$5"
 bt="${BUNDLETOOL_JAR:?BUNDLETOOL_JAR not set}"
+if [[ ! "$want_cert" =~ ^[0-9a-f]{64}$ ]]; then
+  echo "Expected certificate SHA-256 must be 64 lowercase hex chars" >&2
+  exit 1
+fi
 
 echo "bundletool: $(java -jar "$bt" version)"
 manifest() { java -jar "$bt" dump manifest --bundle="$aab" --xpath="$1"; }
@@ -38,6 +42,10 @@ if grep -q '^Signer #2' <<<"$certs"; then
   exit 1
 fi
 got="$(grep -m1 -E '^\s*SHA256:' <<<"$certs" | sed -E 's/^\s*SHA256:\s*//' | tr -d ':' | tr 'A-F' 'a-f')"
+if [[ ! "$got" =~ ^[0-9a-f]{64}$ ]]; then
+  echo "Could not parse AAB signer certificate SHA-256 from keytool output" >&2
+  exit 1
+fi
 if [[ "$got" != "$want_cert" ]]; then
   echo "AAB signer certificate $got does not match expected $want_cert" >&2
   exit 1

@@ -2,9 +2,9 @@ name: eduquest
 description: "EduQuest Engine — reusable content-driven educational game engine. First product: Jelajah Nusantara (V1, no ads)."
 publish_to: 'none'
 
-# App release version (v0.1.0 = demo prerelease). Independent of the engine
+# App release version (v0.1.x = demo prerelease). Independent of the engine
 # version (kEngineVersion) and content schemaVersion.
-version: 0.1.0+1
+version: 0.1.1+2
 
 environment:
   sdk: ^3.10.7
