@@ -1,0 +1,24 @@
+{
+  "_status": "VISUAL DEMO / CONCEPT ASSETS — not production-final. Kit README: images are concept renders (style & layout reference); production needs SVG or hi-res PNG re-export at 1x/2x/3x.",
+  "kit": "EduQuest Engine — Jelajah Nusantara · Design Kit v1.0 (mockup/EduQuest_Design_Kit, unzipped by user, originals unchanged)",
+  "license": "UNKNOWN / not stated in the kit README. Supplied by the product owner, who authorised in-app demo use. Origin of the rendered concept art (author, generator, rights) must be confirmed before store release.",
+  "selection": "Chosen by a read-only per-icon review: only icons legible at 18-56 dp, with no baked-in label plate and no fragments of neighbouring icons. 'minor_bottom_crop' = the kit's auto-crop cuts the bottom outline.",
+  "files": {
+    "hud_koin.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/hud_koin.png", "slot": "hud.coin", "px": "127x115", "sha256": "2bd49a27c330dab0356f756e8892f8ac398620cbc1fc4503a1381c9610d63c85", "quality": "minor_bottom_crop"},
+    "hud_nyawa.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/hud_nyawa.png", "slot": "hud.lives", "px": "138x103", "sha256": "8d8bcfc892a56a5c40c6ca79ff11e08b6a6f33e9180b07116e4e1634fdeb99ff", "quality": "minor_bottom_crop"},
+    "hud_streak.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/hud_streak.png", "slot": "hud.streak", "sha256": "020664c1487d5ca4b5faa3b1de8f897476d43d03b482f9239b344769d0127d9f", "quality": "clean"},
+    "act_skor_level.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/act_skor_level.png", "slot": "hud.trophy", "sha256": "98e7307c444a5f81f19c15dbb43afc6aa586a70a51a122c5c6f892372e421eb0", "quality": "minor_bottom_crop"},
+    "nav_peta_chapter.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/nav_peta_chapter.png", "slot": "tile.chapter", "sha256": "e1848346cfbad713a60edcf547cdfa7f7ab67ebc2b13def5102bb17fb36e9837", "quality": "minor_bottom_crop"},
+    "nav_profil.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/nav_profil.png", "slot": "tile.profile", "sha256": "f9a9c01ac1f5c779f17b43e8385769c15dbb4bd5a89314ccb3cdca08c63234cb", "quality": "minor_bottom_crop"},
+    "btn_lanjutkan_petualangan.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/btn_lanjutkan_petualangan.png", "slot": "action.continue_adventure", "sha256": "33403b0c8f3f9221479e67ef78d9bbe171cb645da40c33eef309d1c1286b16a0", "quality": "minor_bottom_crop"},
+    "set_musik.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/set_musik.png", "slot": "settings.music", "sha256": "a4094e3cb0c1cbd5887fd21e2bef42db4753c47fc1424ff7873708b5980c1b99", "quality": "minor_bottom_crop"},
+    "set_sound.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/set_sound.png", "slot": "settings.sound", "sha256": "b1a3a9ad6b5c64d4b05f9e4b865047cd6a961710462950e2df1f0d96ea8cf6d8", "quality": "clean"},
+    "set_getar.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/set_getar.png", "slot": "settings.vibrate", "sha256": "80d329d2d72c20a1732354500d2f9d44e2c164cdf3677ef1e5f26d15a4483e05", "quality": "clean"},
+    "set_tentang.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/set_tentang.png", "slot": "settings.about", "sha256": "cc48a07094abdc699ea9ede2a29439c0585f565544b18de2e9883c914d3ef1ff", "quality": "minor_bottom_crop"},
+    "set_lisensi.png": {"source": "mockup/EduQuest_Design_Kit/icons/icon_only/set_lisensi.png", "slot": "settings.license", "sha256": "e8a89aa3ce37b8730904fed5c816c9d32185d36a60af84a02d6cfdffd28390ff", "quality": "minor_bottom_crop"}
+  },
+  "rejected": {
+    "scope": ["nav_toko (shop)", "set_mode_anak", "set_unduh_konten (content download)", "hud_energi (no energy feature)", "set_bahasa (not V1)", "act_hint/act_skip (disabled by policy)", "hud_hadiah_harian (no daily gift)", "game_*/card_* (other products)"],
+    "quality": ["act_home/act_lanjut/act_main_ulang/act_pause (circle cut flat)", "nav_beranda (busy at 24dp, bottom cut)", "nav_tantangan_harian (label plate fragment)", "hud_perfect_level (neighbour fragment)", "hud_kuis (cut, no target)", "set_statistik (no target)", "all with_label/* (baked text plate; nav_pengaturan has baked checkerboard)", "pin_level_* (numbers/states baked in)"]
+  }
+}

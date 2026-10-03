@@ -1,0 +1,14 @@
+{
+  "_comment": "Drift web runtime assets. Must match pubspec.lock (checked by test/app/web_runtime_assets_test.dart).",
+  "drift": "2.31.0",
+  "sqlite3": "2.9.4",
+  "driftWorker": {
+    "file": "drift_worker.js",
+    "source": "web/drift_worker.dart (WasmDatabase.workerMainForOpen)",
+    "build": "dart compile js -O4 web/drift_worker.dart -o web/drift_worker.js"
+  },
+  "sqlite3Wasm": {
+    "file": "sqlite3.wasm",
+    "source": "https://github.com/simolus3/sqlite3.dart/releases/download/sqlite3-2.9.4/sqlite3.wasm"
+  }
+}

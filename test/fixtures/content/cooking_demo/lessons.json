@@ -1,0 +1,5 @@
+[
+  {"id": "lesson_knife", "title": "Pisau", "subtitle": "", "paragraphs": ["Synthetic lesson text."], "highlights": [], "review": {"status": "test_fixture", "sources": []}},
+  {"id": "lesson_boil", "title": "Merebus", "subtitle": "", "paragraphs": ["Synthetic lesson text."], "highlights": [], "review": {"status": "test_fixture", "sources": []}},
+  {"id": "lesson_bake", "title": "Memanggang", "subtitle": "", "paragraphs": ["Synthetic lesson text."], "highlights": [], "review": {"status": "test_fixture", "sources": []}}
+]

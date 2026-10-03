@@ -1,0 +1,5 @@
+[
+  {"id": "ls_1", "title": "Materi Satu", "subtitle": "Sub 1", "paragraphs": ["Paragraf A.", "Paragraf B."], "funFact": "Fakta uji.", "highlights": ["Poin 1"], "review": {"status": "needs_human_review", "notes": null, "sources": []}},
+  {"id": "ls_2", "title": "Materi Dua", "subtitle": "Sub 2", "paragraphs": ["Paragraf C."], "image": "assets/brands/history/missing.png", "highlights": [], "review": {"status": "needs_human_review", "sources": []}},
+  {"id": "ls_3", "title": "Materi Tiga", "subtitle": "Sub 3", "paragraphs": ["Paragraf D."], "highlights": [], "review": {"status": "needs_human_review", "sources": []}}
+]

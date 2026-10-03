@@ -1,0 +1,74 @@
+{
+  "gameId": "history_id",
+  "appName": "Jelajah Nusantara",
+  "tagline": "Kuis Sejarah Indonesia",
+  "contentPackId": "history_id",
+  "brandPack": "history",
+  "contentVersion": 1,
+  "schemaVersion": "1.0.0",
+  "minEngineVersion": "1.0.0",
+  "currencyName": "Koin",
+  "features": {
+    "xpEnabled": true,
+    "livesEnabled": true,
+    "streakEnabled": true,
+    "achievementEnabled": true,
+    "dailyChallengeEnabled": true,
+    "adsEnabled": false
+  },
+  "review": {
+    "status": "needs_human_review",
+    "notes": "Seluruh materi dan soal ditulis dengan bantuan AI berdasarkan pengetahuan umum buku pelajaran sejarah. Akurasi fakta, tahun, dan nama WAJIB diverifikasi kurator/ahli sejarah sebelum rilis. Belum ada rujukan sumber yang diverifikasi; daftar sources sengaja dikosongkan (tidak ada sitasi yang dikarang).",
+    "sources": []
+  },
+  "policy": {
+    "status": "provisional_demo",
+    "_comment": "NILAI DEMO SEMENTARA - belum disetujui pemilik produk: ambang lulus/unlock, bintang, hadiah main ulang, regenerasi nyawa, biaya isi ulang, perilaku nyawa habis, kebijakan zona waktu, hint/skip.",
+    "pass": { "minRatio": { "numerator": 2, "denominator": 3 } },
+    "stars": {
+      "threeStars": { "numerator": 1, "denominator": 1 },
+      "twoStars": { "numerator": 2, "denominator": 3 },
+      "oneStar": { "numerator": 1, "denominator": 3 }
+    },
+    "rewards": {
+      "xpPerCorrectAnswer": 10,
+      "levelCompleteXp": 20,
+      "perfectBonusXp": 20,
+      "perfectBonusCoins": 10,
+      "replayXpPercent": 20,
+      "replayCoinPercent": 0,
+      "awardCorrectAnswerXpOnFail": true
+    },
+    "lives": {
+      "maxLives": 5,
+      "startingLives": 5,
+      "regenerationSeconds": 1200,
+      "refillCostCoins": 50,
+      "outOfLivesBehavior": "end_session"
+    },
+    "progression": {
+      "levelXpThresholds": [0, 100, 250, 450, 700, 1000, 1400, 1900, 2500, 3200]
+    },
+    "streak": {
+      "milestones": [
+        { "days": 3, "rewardXp": 50, "rewardCoins": 20 },
+        { "days": 7, "rewardXp": 100, "rewardCoins": 50 },
+        { "days": 14, "rewardXp": 250, "rewardCoins": 100 },
+        { "days": 30, "rewardXp": 500, "rewardCoins": 250 }
+      ]
+    },
+    "dailyChallenge": {
+      "questionCount": 10,
+      "rewardXp": 100,
+      "rewardCoins": 50,
+      "consumesLives": false
+    },
+    "quiz": { "shuffleOptions": true, "hintEnabled": false, "skipEnabled": false },
+    "onboarding": {
+      "startingCoins": 50,
+      "defaultNickname": "Petualang Nusantara",
+      "avatarIds": ["avatar_bima", "avatar_srikandi", "avatar_garuda"]
+    },
+    "calendar": "device_local_date"
+  }
+}

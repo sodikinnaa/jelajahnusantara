@@ -1,0 +1,8 @@
+[
+  {"id": "ach_first_level", "title": "Langkah Pertama", "description": "Selesaikan 1 level.", "criteriaType": "levels_completed", "targetCount": 1, "rewardCoins": 10},
+  {"id": "ach_perfect", "title": "Sempurna", "description": "1 level sempurna.", "criteriaType": "perfect_levels", "targetCount": 1, "rewardCoins": 15, "rewardXp": 5},
+  {"id": "ach_correct_5", "title": "Penjawab", "description": "5 jawaban benar.", "criteriaType": "correct_answers", "targetCount": 5, "rewardCoins": 5},
+  {"id": "ach_daily", "title": "Harian", "description": "1 tantangan harian.", "criteriaType": "daily_challenges_completed", "targetCount": 1, "rewardCoins": 5},
+  {"id": "ach_streak_2", "title": "Rajin", "description": "Streak 2 hari.", "criteriaType": "streak_days", "targetCount": 2, "rewardCoins": 5},
+  {"id": "ach_xp_100", "title": "Seratus XP", "description": "Kumpulkan 100 XP.", "criteriaType": "total_xp", "targetCount": 100, "rewardCoins": 5}
+]

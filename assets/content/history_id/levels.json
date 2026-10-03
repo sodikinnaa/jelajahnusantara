@@ -1,0 +1,122 @@
+[
+  {
+    "id": "level_hist_001",
+    "chapterId": "chapter_hist_01",
+    "order": 1,
+    "title": "Kerajaan Kutai",
+    "description": "Jejak kerajaan Hindu awal di Kalimantan Timur.",
+    "lessonId": "lesson_hist_001",
+    "questionIds": ["q_hist_001", "q_hist_002", "q_hist_003"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": null
+  },
+  {
+    "id": "level_hist_002",
+    "chapterId": "chapter_hist_01",
+    "order": 2,
+    "title": "Kerajaan Tarumanegara",
+    "description": "Raja Purnawarman dan prasasti di Jawa Barat.",
+    "lessonId": "lesson_hist_002",
+    "questionIds": ["q_hist_004", "q_hist_005", "q_hist_006"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_001"
+  },
+  {
+    "id": "level_hist_003",
+    "chapterId": "chapter_hist_01",
+    "order": 3,
+    "title": "Kerajaan Kalingga",
+    "description": "Ratu Shima dan kabar dari catatan Tiongkok.",
+    "lessonId": "lesson_hist_003",
+    "questionIds": ["q_hist_007", "q_hist_008", "q_hist_009"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_002"
+  },
+  {
+    "id": "level_hist_004",
+    "chapterId": "chapter_hist_01",
+    "order": 4,
+    "title": "Kerajaan Sriwijaya",
+    "description": "Kerajaan maritim penguasa jalur dagang.",
+    "lessonId": "lesson_hist_004",
+    "questionIds": ["q_hist_010", "q_hist_011", "q_hist_012"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_003"
+  },
+  {
+    "id": "level_hist_005",
+    "chapterId": "chapter_hist_01",
+    "order": 5,
+    "title": "Mataram Kuno",
+    "description": "Dua wangsa besar di Jawa Tengah.",
+    "lessonId": "lesson_hist_005",
+    "questionIds": ["q_hist_013", "q_hist_014", "q_hist_015"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_004"
+  },
+  {
+    "id": "level_hist_006",
+    "chapterId": "chapter_hist_01",
+    "order": 6,
+    "title": "Borobudur & Prambanan",
+    "description": "Dua candi megah warisan Jawa Tengah.",
+    "lessonId": "lesson_hist_006",
+    "questionIds": ["q_hist_016", "q_hist_017", "q_hist_018"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_005"
+  },
+  {
+    "id": "level_hist_007",
+    "chapterId": "chapter_hist_01",
+    "order": 7,
+    "title": "Kerajaan Kediri",
+    "description": "Raja Jayabaya dan karya sastra Jawa Kuno.",
+    "lessonId": "lesson_hist_007",
+    "questionIds": ["q_hist_019", "q_hist_020", "q_hist_021"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_006"
+  },
+  {
+    "id": "level_hist_008",
+    "chapterId": "chapter_hist_01",
+    "order": 8,
+    "title": "Kerajaan Singhasari",
+    "description": "Dari Ken Arok hingga Kertanegara.",
+    "lessonId": "lesson_hist_008",
+    "questionIds": ["q_hist_022", "q_hist_023", "q_hist_024"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_007"
+  },
+  {
+    "id": "level_hist_009",
+    "chapterId": "chapter_hist_01",
+    "order": 9,
+    "title": "Kerajaan Majapahit",
+    "description": "Hayam Wuruk, Gajah Mada, dan Sumpah Palapa.",
+    "lessonId": "lesson_hist_009",
+    "questionIds": ["q_hist_025", "q_hist_026", "q_hist_027"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_008"
+  },
+  {
+    "id": "level_hist_010",
+    "chapterId": "chapter_hist_01",
+    "order": 10,
+    "title": "Kerajaan Islam Awal",
+    "description": "Samudera Pasai dan Kesultanan Demak.",
+    "lessonId": "lesson_hist_010",
+    "questionIds": ["q_hist_028", "q_hist_029", "q_hist_030"],
+    "xpReward": 20,
+    "coinReward": 10,
+    "unlockRequirement": "level_hist_009"
+  }
+]

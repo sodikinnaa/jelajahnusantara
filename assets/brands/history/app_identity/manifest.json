@@ -1,0 +1,313 @@
+{
+  "_status": "Derived from a user-supplied design presentation sheet. Licence/origin UNKNOWN \u2014 confirm before store release.",
+  "source": {
+    "path": "mockup/icon/image.png",
+    "sha256": "53917f926f733984a8ed14e21422f54b7563e65676ae9cf453d2b975b774730f",
+    "px": "1774x887",
+    "alpha": "none (RGB) \u2014 transparency in outputs comes only from geometric rounded/circle masks, never from erasing artwork"
+  },
+  "method": {
+    "panel_detection": "flood fill of non-white pixels (min channel < 231) from seed points",
+    "seeds": {
+      "main_icon": [
+        400,
+        450
+      ],
+      "favicon_panel": [
+        1340,
+        480
+      ],
+      "logo_wordmark": [
+        1250,
+        720
+      ],
+      "icon_mark": [
+        1585,
+        705
+      ]
+    },
+    "mask_inset_px": 2,
+    "resize": "area-average downscale with premultiplied alpha; only master_1024_UPSCALED is upscaled (bilinear)",
+    "brand_background": "#4EC4F4",
+    "adaptive_rule": "icon rounded-square sized to fit entirely inside the 66dp-of-108dp safe circle",
+    "maskable_rule": "icon rounded-square sized to fit entirely inside the centred 80% circle"
+  },
+  "panels": {
+    "main_icon": {
+      "box_x0y0x1y1": [
+        31,
+        48,
+        792,
+        820
+      ],
+      "size": [
+        761,
+        772
+      ],
+      "corner_radius_px": 170.7
+    },
+    "favicon_panel": {
+      "box_x0y0x1y1": [
+        1273,
+        409,
+        1410,
+        547
+      ],
+      "size": [
+        137,
+        138
+      ],
+      "corner_radius_px": 27.3
+    },
+    "logo_wordmark": {
+      "box_x0y0x1y1": [
+        1059,
+        641,
+        1443,
+        797
+      ],
+      "size": [
+        384,
+        156
+      ]
+    },
+    "icon_mark": {
+      "box_x0y0x1y1": [
+        1489,
+        626,
+        1683,
+        790
+      ],
+      "size": [
+        194,
+        164
+      ]
+    }
+  },
+  "adaptive_foreground_checks": {
+    "mdpi": {
+      "canvas": 108,
+      "icon_px": 52,
+      "opaque_px_outside_66dp_circle": 0,
+      "opaque_px_outside_72dp_viewport_circle": 0
+    },
+    "hdpi": {
+      "canvas": 162,
+      "icon_px": 79,
+      "opaque_px_outside_66dp_circle": 0,
+      "opaque_px_outside_72dp_viewport_circle": 0
+    },
+    "xhdpi": {
+      "canvas": 216,
+      "icon_px": 106,
+      "opaque_px_outside_66dp_circle": 0,
+      "opaque_px_outside_72dp_viewport_circle": 0
+    },
+    "xxhdpi": {
+      "canvas": 324,
+      "icon_px": 159,
+      "opaque_px_outside_66dp_circle": 0,
+      "opaque_px_outside_72dp_viewport_circle": 0
+    },
+    "xxxhdpi": {
+      "canvas": 432,
+      "icon_px": 213,
+      "opaque_px_outside_66dp_circle": 0,
+      "opaque_px_outside_72dp_viewport_circle": 0
+    }
+  },
+  "files": {
+    "crops/main_icon_native.png": {
+      "px": "761x772",
+      "alpha": "none (opaque RGB)",
+      "sha256": "87e80720c0af5711d1cd1725af9f61dc87a5353159e838f31ba06c6480779cb5",
+      "note": "exact crop, sheet white outside the rounded corners"
+    },
+    "crops/main_icon_masked_native.png": {
+      "px": "772x772",
+      "alpha": "RGBA",
+      "sha256": "70b49fcbd1486941de7ad0a143c529b8a03e7f357c697e2a072a4db5b4a7f8df",
+      "note": "rounded-rect alpha mask (geometric), transparent corners"
+    },
+    "master/master_native_772.png": {
+      "px": "772x772",
+      "alpha": "RGBA",
+      "sha256": "70b49fcbd1486941de7ad0a143c529b8a03e7f357c697e2a072a4db5b4a7f8df",
+      "note": "highest-fidelity master (native resolution)"
+    },
+    "master/master_1024_UPSCALED.png": {
+      "px": "1024x1024",
+      "alpha": "RGBA",
+      "sha256": "dd98b76d2ac9468d1bf6a4dfc0b259648f5e9a47498731cdd1ec4ef1a334a3fa",
+      "note": "UPSCALED bilinear from 772px: no new detail, convenience only"
+    },
+    "crops/favicon_panel_native.png": {
+      "px": "137x138",
+      "alpha": "none (opaque RGB)",
+      "sha256": "fc749898545f5f0481597f1522a6ca9a5bf849f1eb2160d5aefea01dd8b75347",
+      "note": "exact crop"
+    },
+    "crops/favicon_panel_masked_native.png": {
+      "px": "138x138",
+      "alpha": "RGBA",
+      "sha256": "4931215bedbb238e93d67516fc685b197b473411a6d9b4ec61c15149ec389d86",
+      "note": "rounded-rect alpha mask"
+    },
+    "crops/logo_wordmark_native.png": {
+      "px": "384x156",
+      "alpha": "none (opaque RGB)",
+      "sha256": "d16206becfae4a2778f5885be4a8d40d871ed6cb33c38bd21314f0949c99cde9",
+      "note": "opaque; white text means no safe auto-transparency"
+    },
+    "crops/logo_wordmark_256w.png": {
+      "px": "256x104",
+      "alpha": "none (opaque RGB)",
+      "sha256": "d0557f0d2cf1d98cde9b188118abc08cd88f47718addea45b954102abb34afd4",
+      "note": "downscaled, aspect preserved"
+    },
+    "crops/icon_mark_native.png": {
+      "px": "194x164",
+      "alpha": "none (opaque RGB)",
+      "sha256": "c793df7ca4a38790da65cfca03be73561c601eb068e626da33c3a7678d8f0a9d",
+      "note": "opaque white background (no alpha in source)"
+    },
+    "crops/icon_mark_128.png": {
+      "px": "128x108",
+      "alpha": "none (opaque RGB)",
+      "sha256": "236a896a13927d1f3d294ee6ba26d75be79b4bd3dca700c069d5f414683cde90",
+      "note": "downscaled"
+    },
+    "web/favicon-16.png": {
+      "px": "16x16",
+      "alpha": "RGBA",
+      "sha256": "76d38a20cb90d637148b9f880dd8a30e9cb372e112a0498bbbaed2eb5481d112",
+      "note": "from favicon panel"
+    },
+    "web/favicon-32.png": {
+      "px": "32x32",
+      "alpha": "RGBA",
+      "sha256": "ae1ac9e229bbc17a5cb9f63aa091a25eaa99d40e7be6b1f958d5938b95a12cfa",
+      "note": "from favicon panel"
+    },
+    "web/favicon-48.png": {
+      "px": "48x48",
+      "alpha": "RGBA",
+      "sha256": "ba121988570f0323797bce7a33dd9d8e9a61f817f5d1c2415af7cf749ce7c8f1",
+      "note": "from favicon panel"
+    },
+    "web/favicon.png": {
+      "px": "32x32",
+      "alpha": "RGBA",
+      "sha256": "ae1ac9e229bbc17a5cb9f63aa091a25eaa99d40e7be6b1f958d5938b95a12cfa",
+      "note": "default favicon (32)"
+    },
+    "web/favicon.ico": {
+      "px": "16,32,48 (PNG-in-ICO)",
+      "sha256": "3cca79fb0920d0ae7e5c7b70ce1d22634d6d97c59eabae6056972c4f4069cd4e"
+    },
+    "web/Icon-192.png": {
+      "px": "192x192",
+      "alpha": "RGBA",
+      "sha256": "b90bba06ced5be659fa1e4b1d052ed04ee1d95192ed66627c22f9526737010e3",
+      "note": "purpose any; transparent corners"
+    },
+    "web/Icon-maskable-192.png": {
+      "px": "192x192",
+      "alpha": "RGBA",
+      "sha256": "383a5fd80d0f77ee95c437739810a1303d880be172144472cabe92d7d9852690",
+      "note": "icon 123px inside 80% safe circle on #4EC4F4",
+      "alpha_outside_80pct_circle_before_bg": 0
+    },
+    "web/Icon-512.png": {
+      "px": "512x512",
+      "alpha": "RGBA",
+      "sha256": "477507ab4a55c7a5abc5884d270fce21b3e2552e3b2ac1e67a1fbd88339f7488",
+      "note": "purpose any; transparent corners"
+    },
+    "web/Icon-maskable-512.png": {
+      "px": "512x512",
+      "alpha": "RGBA",
+      "sha256": "c4656f46274ef602d51f498e2765b77ce9005f1681fd9778e4b1bafe3737e7fe",
+      "note": "icon 331px inside 80% safe circle on #4EC4F4",
+      "alpha_outside_80pct_circle_before_bg": 0
+    },
+    "web/apple-touch-icon.png": {
+      "px": "180x180",
+      "alpha": "none (opaque RGB)",
+      "sha256": "9eea7efbc2e1607a86d1352de722ebfdf867658e2fcf7ef436b2bf94b1d53881",
+      "note": "opaque; corners filled #4EC4F4"
+    },
+    "android/mipmap-mdpi/ic_launcher.png": {
+      "px": "48x48",
+      "alpha": "RGBA",
+      "sha256": "7262ef9ae9d14f58f195c46453e22c5b7dfa9c17f1c973d138e579950a9cb01d",
+      "note": "legacy (<API26), transparent corners"
+    },
+    "android/mipmap-hdpi/ic_launcher.png": {
+      "px": "72x72",
+      "alpha": "RGBA",
+      "sha256": "451799957938b6f0fa8954f0b01e5a4d5f1626bc1aebf09233af5e1462ad41d8",
+      "note": "legacy (<API26), transparent corners"
+    },
+    "android/mipmap-xhdpi/ic_launcher.png": {
+      "px": "96x96",
+      "alpha": "RGBA",
+      "sha256": "45b719aa102272d37ded05853b80e77a0674f91e44857ce233d9c62dfaec0dc5",
+      "note": "legacy (<API26), transparent corners"
+    },
+    "android/mipmap-xxhdpi/ic_launcher.png": {
+      "px": "144x144",
+      "alpha": "RGBA",
+      "sha256": "41a9694ae1432e8131e1ceb8ee05836ba7cec6a4c07965213d23dd2f5af071cf",
+      "note": "legacy (<API26), transparent corners"
+    },
+    "android/mipmap-xxxhdpi/ic_launcher.png": {
+      "px": "192x192",
+      "alpha": "RGBA",
+      "sha256": "b90bba06ced5be659fa1e4b1d052ed04ee1d95192ed66627c22f9526737010e3",
+      "note": "legacy (<API26), transparent corners"
+    },
+    "android/mipmap-mdpi/ic_launcher_foreground.png": {
+      "px": "108x108",
+      "alpha": "RGBA",
+      "sha256": "e3b0d2e24ebc24ead67a2850ebdc669a00207689cca9518adc4777a16c1a6273",
+      "note": "adaptive fg, icon 52px within 66/108 safe circle"
+    },
+    "android/mipmap-hdpi/ic_launcher_foreground.png": {
+      "px": "162x162",
+      "alpha": "RGBA",
+      "sha256": "a4f827061a5cd38456459136793cf485c116f849de58288ecabee6a264755e40",
+      "note": "adaptive fg, icon 79px within 66/108 safe circle"
+    },
+    "android/mipmap-xhdpi/ic_launcher_foreground.png": {
+      "px": "216x216",
+      "alpha": "RGBA",
+      "sha256": "267d3315f6092ccead6f1f2b485d09436cbe4a8fe6b35be354ea384735788b63",
+      "note": "adaptive fg, icon 106px within 66/108 safe circle"
+    },
+    "android/mipmap-xxhdpi/ic_launcher_foreground.png": {
+      "px": "324x324",
+      "alpha": "RGBA",
+      "sha256": "866975833c115bd8998c6de0eed8c0f5e84fa2cce0da66831b8078c3cd4b3861",
+      "note": "adaptive fg, icon 159px within 66/108 safe circle"
+    },
+    "android/mipmap-xxxhdpi/ic_launcher_foreground.png": {
+      "px": "432x432",
+      "alpha": "RGBA",
+      "sha256": "488c146c209b21b1aa7dde15cc04b7c89920ad68121fc7badb4e47c93333423a",
+      "note": "adaptive fg, icon 213px within 66/108 safe circle"
+    },
+    "android/play_store_512.png": {
+      "px": "512x512",
+      "alpha": "none (opaque RGB)",
+      "sha256": "2065fb61f7f3d968888ed1f14666c1d6740c3319ac29139b58f71b09b6990aea",
+      "note": "opaque full square; corners filled #4EC4F4"
+    },
+    "preview/contact_sheet.png": {
+      "px": "1100x520",
+      "alpha": "RGBA",
+      "sha256": "3df14d82dc91fb4fb5908139cad513f19c18210e1c5d4322df482b8ef42edb28",
+      "note": "review only: adaptive icon under circle/rounded/square masks + legacy & favicon sizes"
+    }
+  }
+}

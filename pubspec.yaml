@@ -1,0 +1,47 @@
+name: eduquest
+description: "EduQuest Engine — reusable content-driven educational game engine. First product: Jelajah Nusantara (V1, no ads)."
+publish_to: 'none'
+
+# App release version (v0.1.0 = demo prerelease). Independent of the engine
+# version (kEngineVersion) and content schemaVersion.
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.10.7
+
+# V1 ADS OFF: google_mobile_ads is intentionally NOT a dependency (V2 roadmap only).
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.0.0
+  go_router: ^16.0.0
+  drift: ^2.28.0
+  drift_flutter: ^0.2.7
+  # Direct use of sqlite3/wasm.dart for the web main-thread fallback. Must stay
+  # at the version matching web/sqlite3.wasm (see web/web_runtime_assets.json).
+  sqlite3: 2.9.4
+  shared_preferences: ^2.5.0
+  audioplayers: ^6.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.28.0
+  build_runner: ^2.5.0
+
+flutter:
+  uses-material-design: true
+
+  # Only the active content/brand pack and the 6 selected event SFX are bundled.
+  # assets/audio/source/** (original Kenney OGG packs) is deliberately NOT bundled.
+  assets:
+    - assets/content/history_id/
+    - assets/brands/history/
+    - assets/brands/history/icons/
+    - assets/audio/click.mp3
+    - assets/audio/correct.mp3
+    - assets/audio/wrong.mp3
+    - assets/audio/level_complete.mp3
+    - assets/audio/achievement.mp3
+    - assets/audio/player_level_up.mp3

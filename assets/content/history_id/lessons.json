@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lesson_hist_001",
+    "title": "Kerajaan Kutai",
+    "subtitle": "Kerajaan Hindu awal di Kalimantan Timur",
+    "paragraphs": [
+      "Kerajaan Kutai berdiri di wilayah Kalimantan Timur, di sekitar Sungai Mahakam. Kutai sering disebut sebagai salah satu kerajaan bercorak Hindu tertua di Nusantara, diperkirakan berdiri sekitar abad ke-4 Masehi.",
+      "Keberadaan Kutai diketahui dari prasasti berbentuk tiang batu yang disebut Yupa. Prasasti ini menyebut nama raja-raja Kutai, yaitu Kudungga, Aswawarman, dan Mulawarman."
+    ],
+    "funFact": "Prasasti Yupa mencatat kedermawanan Raja Mulawarman yang menyedekahkan 20.000 ekor sapi kepada kaum Brahmana.",
+    "highlights": ["Kalimantan Timur", "Prasasti Yupa", "Raja Mulawarman", "Huruf Pallawa & bahasa Sanskerta"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_002",
+    "title": "Kerajaan Tarumanegara",
+    "subtitle": "Kerajaan Hindu di Jawa Barat",
+    "paragraphs": [
+      "Kerajaan Tarumanegara berkembang di wilayah Jawa Barat sekitar abad ke-5 Masehi. Raja yang paling terkenal adalah Purnawarman.",
+      "Sejumlah prasasti peninggalan Tarumanegara ditemukan di sekitar Bogor dan Jakarta. Prasasti Ciaruteun memuat pahatan sepasang telapak kaki yang dikaitkan dengan Raja Purnawarman."
+    ],
+    "funFact": "Prasasti Tugu menceritakan penggalian sungai atau saluran air pada masa Purnawarman, yang diduga berkaitan dengan pengairan dan pencegahan banjir.",
+    "highlights": ["Jawa Barat", "Raja Purnawarman", "Prasasti Ciaruteun", "Prasasti Tugu"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_003",
+    "title": "Kerajaan Kalingga",
+    "subtitle": "Kisah Ratu Shima dari Jawa Tengah",
+    "paragraphs": [
+      "Kerajaan Kalingga (Holing) diperkirakan berada di wilayah Jawa Tengah sekitar abad ke-7 Masehi. Banyak keterangan tentang Kalingga diperoleh dari catatan Tiongkok.",
+      "Penguasa Kalingga yang terkenal adalah Ratu Shima. Ia dikenal sangat tegas dalam menegakkan hukum dan keadilan bagi rakyatnya."
+    ],
+    "funFact": "Menurut kisah yang populer, Ratu Shima tetap menghukum anggota keluarganya sendiri yang melanggar aturan.",
+    "highlights": ["Jawa Tengah", "Ratu Shima", "Catatan Tiongkok", "Penegakan hukum"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; bagian kisah Ratu Shima bersifat tradisi/legenda dan perlu ditinjau.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_004",
+    "title": "Kerajaan Sriwijaya",
+    "subtitle": "Kerajaan maritim di Sumatra",
+    "paragraphs": [
+      "Sriwijaya adalah kerajaan maritim bercorak Buddha yang berpusat di Sumatra bagian selatan, sering dikaitkan dengan daerah Palembang. Sriwijaya berkembang pesat sekitar abad ke-7 hingga ke-11 Masehi.",
+      "Sriwijaya kuat karena menguasai jalur perdagangan laut, termasuk Selat Malaka. Kapal-kapal dagang dari berbagai negeri singgah di pelabuhannya."
+    ],
+    "funFact": "Sriwijaya juga dikenal sebagai pusat pembelajaran agama Buddha yang dikunjungi para peziarah dan pelajar dari luar negeri.",
+    "highlights": ["Sumatra Selatan", "Kerajaan maritim", "Selat Malaka", "Pusat agama Buddha"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_005",
+    "title": "Mataram Kuno",
+    "subtitle": "Wangsa Sanjaya dan Wangsa Syailendra",
+    "paragraphs": [
+      "Kerajaan Mataram Kuno berkembang di Jawa Tengah sekitar abad ke-8 Masehi. Kerajaan ini dikenal dengan dua wangsa: Wangsa Sanjaya yang bercorak Hindu dan Wangsa Syailendra yang bercorak Buddha.",
+      "Prasasti Canggal dikaitkan dengan Raja Sanjaya. Pada masa berikutnya, pusat pemerintahan Mataram dipindahkan ke Jawa Timur oleh Mpu Sindok."
+    ],
+    "funFact": "Banyak candi besar di Jawa Tengah dibangun pada masa Mataram Kuno, baik candi Hindu maupun candi Buddha.",
+    "highlights": ["Jawa Tengah", "Wangsa Sanjaya", "Wangsa Syailendra", "Mpu Sindok"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_006",
+    "title": "Candi Borobudur & Prambanan",
+    "subtitle": "Warisan dunia dari Nusantara",
+    "paragraphs": [
+      "Candi Borobudur adalah candi Buddha yang dibangun pada masa Wangsa Syailendra dan terletak di Magelang, Jawa Tengah. Borobudur diakui UNESCO sebagai Warisan Dunia.",
+      "Candi Prambanan adalah kompleks candi Hindu yang dibangun sekitar abad ke-9. Candi utamanya dipersembahkan untuk Trimurti: Brahma, Wisnu, dan Siwa."
+    ],
+    "funFact": "Dinding Candi Borobudur dihiasi ribuan panel relief yang menggambarkan ajaran Buddha dan kehidupan masyarakat masa itu.",
+    "highlights": ["Magelang, Jawa Tengah", "Candi Buddha", "Candi Hindu", "Warisan Dunia UNESCO"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_007",
+    "title": "Kerajaan Kediri",
+    "subtitle": "Masa kejayaan sastra Jawa Kuno",
+    "paragraphs": [
+      "Kerajaan Kediri berkembang di Jawa Timur sekitar abad ke-12 Masehi. Raja yang paling terkenal adalah Jayabaya.",
+      "Pada masa Kediri lahir karya sastra penting, salah satunya Kakawin Bharatayuddha yang dikarang oleh Mpu Sedah dan Mpu Panuluh."
+    ],
+    "funFact": "Nama Jayabaya dikenal luas lewat ramalan yang disebut Jangka Jayabaya.",
+    "highlights": ["Jawa Timur", "Raja Jayabaya", "Kakawin Bharatayuddha", "Mpu Sedah & Mpu Panuluh"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_008",
+    "title": "Kerajaan Singhasari",
+    "subtitle": "Dari Ken Arok hingga Kertanegara",
+    "paragraphs": [
+      "Kerajaan Singhasari didirikan oleh Ken Arok di Jawa Timur pada abad ke-13 Masehi.",
+      "Raja terakhir Singhasari adalah Kertanegara. Ia mengirim Ekspedisi Pamalayu ke Sumatra untuk memperluas pengaruh Singhasari."
+    ],
+    "funFact": "Kisah Ken Arok dan keris Mpu Gandring adalah salah satu cerita sejarah bercampur legenda yang paling terkenal di Jawa.",
+    "highlights": ["Jawa Timur", "Ken Arok", "Kertanegara", "Ekspedisi Pamalayu"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; kisah keris Mpu Gandring bersifat legenda dan perlu ditinjau.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_009",
+    "title": "Kerajaan Majapahit",
+    "subtitle": "Kerajaan besar di Jawa Timur",
+    "paragraphs": [
+      "Majapahit didirikan oleh Raden Wijaya pada akhir abad ke-13. Kerajaan ini mencapai puncak kejayaan pada masa Raja Hayam Wuruk dengan Mahapatih Gajah Mada.",
+      "Gajah Mada terkenal dengan Sumpah Palapa, tekadnya untuk mempersatukan Nusantara. Kitab Negarakertagama karya Mpu Prapanca menggambarkan keadaan Majapahit."
+    ],
+    "funFact": "Semboyan Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular yang ditulis pada masa Majapahit.",
+    "highlights": ["Raden Wijaya", "Hayam Wuruk", "Gajah Mada", "Sumpah Palapa"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  },
+  {
+    "id": "lesson_hist_010",
+    "title": "Kerajaan Islam Awal",
+    "subtitle": "Samudera Pasai dan Kesultanan Demak",
+    "paragraphs": [
+      "Samudera Pasai di pesisir utara Aceh dikenal sebagai salah satu kerajaan Islam awal di Nusantara. Rajanya yang pertama adalah Sultan Malik as-Saleh.",
+      "Di Pulau Jawa, Kesultanan Demak dikenal sebagai kerajaan Islam pertama. Kesultanan ini didirikan oleh Raden Patah."
+    ],
+    "funFact": "Masjid Agung Demak dikaitkan dengan peran para Wali Songo dalam penyebaran Islam di Jawa.",
+    "highlights": ["Aceh", "Sultan Malik as-Saleh", "Kesultanan Demak", "Raden Patah"],
+    "review": { "status": "needs_human_review", "notes": "Ditulis dengan bantuan AI; verifikasi fakta oleh ahli sejarah.", "sources": [] }
+  }
+]

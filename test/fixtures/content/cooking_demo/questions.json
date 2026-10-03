@@ -1,0 +1,8 @@
+[
+  {"id": "ck_1", "type": "multiple_choice", "prompt": "Fixture Q1?", "options": [{"id": "o1", "text": "x"}, {"id": "o2", "text": "y"}, {"id": "o3", "text": "z"}], "correctOptionId": "o3", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}},
+  {"id": "ck_2", "type": "true_false", "prompt": "Fixture Q2?", "options": [{"id": "yes", "text": "Benar"}, {"id": "no", "text": "Salah"}], "correctOptionId": "no", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}},
+  {"id": "ck_3", "type": "multiple_choice", "prompt": "Fixture Q3?", "options": [{"id": "o1", "text": "x"}, {"id": "o2", "text": "y"}], "correctOptionId": "o1", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}},
+  {"id": "ck_4", "type": "true_false", "prompt": "Fixture Q4?", "options": [{"id": "yes", "text": "Benar"}, {"id": "no", "text": "Salah"}], "correctOptionId": "yes", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}},
+  {"id": "ck_5", "type": "multiple_choice", "prompt": "Fixture Q5?", "options": [{"id": "o1", "text": "x"}, {"id": "o2", "text": "y"}, {"id": "o3", "text": "z"}, {"id": "o4", "text": "w"}], "correctOptionId": "o2", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}},
+  {"id": "ck_6", "type": "true_false", "prompt": "Fixture Q6?", "options": [{"id": "yes", "text": "Benar"}, {"id": "no", "text": "Salah"}], "correctOptionId": "yes", "explanation": "fixture", "review": {"status": "test_fixture", "sources": []}}
+]

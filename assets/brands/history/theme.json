@@ -1,0 +1,43 @@
+{
+  "brandPack": "history",
+  "_comment": "Palet dari mockup/EduQuest_Design_Kit/tokens/design_tokens.json (v1.0), dipetakan ke peran semantik engine. navyLight & skyBottom tidak ada di kit (dipertahankan). Font kit (Lilita One/Baloo 2/Nunito) TIDAK dibundel: berkas font tidak ada di kit & unduhan belum diizinkan.",
+  "_tokenMapping": "navy=navy, navyLight=(lama), gold=gold, goldDark=primaryDark, orange=primary, green=success, greenDark=successDark, blue=secondary, blueDark=secondaryDark, red=danger, cream=cream, parchment=infoBg, skyTop=sky, skyBottom=(lama), textDark=textDark",
+  "colors": {
+    "navy": "#0F2F4D",
+    "navyLight": "#1F4C8A",
+    "gold": "#FFDE4B",
+    "goldDark": "#C86A08",
+    "orange": "#FD9A1A",
+    "green": "#4CC93A",
+    "greenDark": "#2E8F23",
+    "blue": "#2196EB",
+    "blueDark": "#0B5EA8",
+    "red": "#F0433C",
+    "cream": "#FFF4DC",
+    "parchment": "#FEEDC3",
+    "skyTop": "#4EC4F4",
+    "skyBottom": "#BFE8FF",
+    "textDark": "#1F2937"
+  },
+  "mascotEmoji": "🧒",
+  "icons": {
+    "_comment": "Ikon konsep demo dari EduQuest_Design_Kit (bukan aset produksi final). Provenance: icons/MANIFEST.json.",
+    "hud.coin": "assets/brands/history/icons/hud_koin.png",
+    "hud.lives": "assets/brands/history/icons/hud_nyawa.png",
+    "hud.streak": "assets/brands/history/icons/hud_streak.png",
+    "hud.trophy": "assets/brands/history/icons/act_skor_level.png",
+    "tile.chapter": "assets/brands/history/icons/nav_peta_chapter.png",
+    "tile.profile": "assets/brands/history/icons/nav_profil.png",
+    "action.continue_adventure": "assets/brands/history/icons/btn_lanjutkan_petualangan.png",
+    "settings.music": "assets/brands/history/icons/set_musik.png",
+    "settings.sound": "assets/brands/history/icons/set_sound.png",
+    "settings.vibrate": "assets/brands/history/icons/set_getar.png",
+    "settings.about": "assets/brands/history/icons/set_tentang.png",
+    "settings.license": "assets/brands/history/icons/set_lisensi.png"
+  },
+  "avatars": [
+    {"id": "avatar_bima", "name": "Bima", "emoji": "🧒", "color": "#F2A93B"},
+    {"id": "avatar_srikandi", "name": "Srikandi", "emoji": "👧", "color": "#E57373"},
+    {"id": "avatar_garuda", "name": "Garuda", "emoji": "🦅", "color": "#4FA3E0"}
+  ]
+}

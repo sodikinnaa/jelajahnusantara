@@ -1,0 +1,5 @@
+[
+  {"id": "knife_skills", "chapterId": "kitchen_basics", "order": 1, "title": "Pisau", "description": "", "lessonId": "lesson_knife", "questionIds": ["ck_1", "ck_2"], "coinReward": 4, "unlockRequirement": null},
+  {"id": "boiling", "chapterId": "kitchen_basics", "order": 2, "title": "Merebus", "description": "", "lessonId": "lesson_boil", "questionIds": ["ck_3", "ck_4"], "coinReward": 4, "unlockRequirement": "knife_skills"},
+  {"id": "baking", "chapterId": "kitchen_basics", "order": 3, "title": "Memanggang", "description": "", "lessonId": "lesson_bake", "questionIds": ["ck_5", "ck_6"], "xpReward": 40, "coinReward": 6, "unlockRequirement": "boiling"}
+]

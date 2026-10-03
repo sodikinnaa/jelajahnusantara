@@ -1,0 +1,5 @@
+[
+  {"id": "lv_1", "chapterId": "ch_1", "order": 1, "title": "Level Satu", "description": "Pertama", "lessonId": "ls_1", "questionIds": ["q_1", "q_2", "q_3"], "coinReward": 10, "unlockRequirement": null},
+  {"id": "lv_2", "chapterId": "ch_1", "order": 2, "title": "Level Dua", "description": "Kedua", "lessonId": "ls_2", "questionIds": ["q_4", "q_5", "q_6"], "xpReward": 30, "coinReward": 15, "unlockRequirement": "lv_1"},
+  {"id": "lv_3", "chapterId": "ch_1", "order": 3, "title": "Level Tiga", "description": "Ketiga", "lessonId": "ls_3", "questionIds": ["q_7", "q_8", "q_9"], "coinReward": 20, "unlockRequirement": "lv_2"}
+]

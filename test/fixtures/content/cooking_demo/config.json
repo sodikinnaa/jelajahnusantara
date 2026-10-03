@@ -1,0 +1,51 @@
+{
+  "gameId": "cooking_demo",
+  "appName": "Dapur Pintar (test fixture)",
+  "tagline": "Generic-engine test pack, not a product",
+  "contentPackId": "cooking_demo",
+  "brandPack": "cooking",
+  "contentVersion": 1,
+  "schemaVersion": "1.0.0",
+  "minEngineVersion": "1.0.0",
+  "currencyName": "Bintang",
+  "features": {
+    "xpEnabled": true,
+    "livesEnabled": false,
+    "streakEnabled": true,
+    "achievementEnabled": true,
+    "dailyChallengeEnabled": true,
+    "adsEnabled": false
+  },
+  "review": {"status": "test_fixture", "notes": "Synthetic content for engine tests only.", "sources": []},
+  "policy": {
+    "status": "provisional_demo",
+    "pass": {"minRatio": {"numerator": 1, "denominator": 2}},
+    "stars": {
+      "threeStars": {"numerator": 1, "denominator": 1},
+      "twoStars": {"numerator": 1, "denominator": 2},
+      "oneStar": {"numerator": 1, "denominator": 4}
+    },
+    "rewards": {
+      "xpPerCorrectAnswer": 5,
+      "levelCompleteXp": 15,
+      "perfectBonusXp": 10,
+      "perfectBonusCoins": 3,
+      "replayXpPercent": 50,
+      "replayCoinPercent": 0,
+      "awardCorrectAnswerXpOnFail": false
+    },
+    "lives": {
+      "maxLives": 3,
+      "startingLives": 3,
+      "regenerationSeconds": null,
+      "refillCostCoins": null,
+      "outOfLivesBehavior": "end_session"
+    },
+    "progression": {"levelXpThresholds": [0, 50, 120]},
+    "streak": {"milestones": [{"days": 2, "rewardXp": 10, "rewardCoins": 2}]},
+    "dailyChallenge": {"questionCount": 3, "rewardXp": 30, "rewardCoins": 5, "consumesLives": false},
+    "quiz": {"shuffleOptions": false, "hintEnabled": false, "skipEnabled": false},
+    "onboarding": {"startingCoins": 0, "defaultNickname": "Koki Muda", "avatarIds": ["chef_a", "chef_b"]},
+    "calendar": "device_local_date"
+  }
+}

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Read-only by default; this workflow never publishes anything.
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-and-build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@de7274f081f381c8f8158605e0321c36c376e2e6 # v6.0.1
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      - name: Install Flutter (pinned)
+        run: bash scripts/ci_install_flutter.sh
+
+      - name: Quality gates (codegen, worker, wasm checksum, format, analyze, test)
+        run: bash scripts/ci_check.sh
+
+      - name: Limit Gradle heap for hosted runner
+        run: |
+          mkdir -p ~/.gradle
+          echo "org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g" >> ~/.gradle/gradle.properties
+
+      - name: Build Android APK (history, release build type, debug-signed)
+        run: flutter build apk --flavor history --release --dart-define=GAME_ID=history_id
+
+      - name: Build web
+        run: flutter build web --release --dart-define=GAME_ID=history_id

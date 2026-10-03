@@ -1,0 +1,9 @@
+[
+  {"id": "ach_first_level", "title": "Langkah Pertama", "description": "Selesaikan 1 level.", "criteriaType": "levels_completed", "targetCount": 1, "rewardCoins": 20},
+  {"id": "ach_complete_5", "title": "Penjelajah Muda", "description": "Selesaikan 5 level.", "criteriaType": "levels_completed", "targetCount": 5, "rewardCoins": 50},
+  {"id": "ach_complete_10", "title": "Pejuang Pemula", "description": "Selesaikan 10 level.", "criteriaType": "levels_completed", "targetCount": 10, "rewardCoins": 100},
+  {"id": "ach_perfect_3", "title": "Perfect Explorer", "description": "Raih skor sempurna di 3 level berbeda.", "criteriaType": "perfect_levels", "targetCount": 3, "rewardCoins": 75},
+  {"id": "ach_correct_25", "title": "Ahli Sejarah", "description": "Jawab 25 soal dengan benar.", "criteriaType": "correct_answers", "targetCount": 25, "rewardCoins": 60},
+  {"id": "ach_streak_3", "title": "Pejuang Konsisten", "description": "Capai streak belajar 3 hari.", "criteriaType": "streak_days", "targetCount": 3, "rewardCoins": 50},
+  {"id": "ach_daily_1", "title": "Penantang Harian", "description": "Selesaikan 1 Tantangan Harian.", "criteriaType": "daily_challenges_completed", "targetCount": 1, "rewardCoins": 30}
+]
