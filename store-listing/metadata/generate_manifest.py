@@ -23,12 +23,12 @@ def get_file_info(filename, provenance, model, is_image=False):
     return info
 
 manifest = []
-manifest.append(get_file_info("listing-id.json", "Generated text based on specs", "Gemini 3.1 Pro"))
-manifest.append(get_file_info("listing-id.txt", "Generated text based on specs", "Gemini 3.1 Pro"))
+manifest.append(get_file_info("metadata/listing-id.json", "Generated text based on specs", "Gemini 3.1 Pro"))
+manifest.append(get_file_info("metadata/listing-id.txt", "Generated text based on specs", "Gemini 3.1 Pro"))
 manifest.append(get_file_info("icon_512.png", "assets/brands/history/app_identity/android/play_store_512.png", "N/A", True))
 manifest.append(get_file_info("feature_graphic.jpg", "Generated and cropped to 1024x500", "Imagen", True))
 
-with open('/home/dev/workspace/sodikin/game/store-listing/manifest.json', 'w') as f:
+with open('/home/dev/workspace/sodikin/game/store-listing/metadata/manifest.json', 'w') as f:
     json.dump(manifest, f, indent=4)
 
 print("Manifest created.")

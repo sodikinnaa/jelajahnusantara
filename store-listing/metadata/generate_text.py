@@ -34,10 +34,10 @@ data = {
     }
 }
 
-with open('/home/dev/workspace/sodikin/game/store-listing/listing-id.json', 'w') as f:
+with open('/home/dev/workspace/sodikin/game/store-listing/metadata/listing-id.json', 'w') as f:
     json.dump(data, f, indent=4)
 
-with open('/home/dev/workspace/sodikin/game/store-listing/listing-id.txt', 'w') as f:
+with open('/home/dev/workspace/sodikin/game/store-listing/metadata/listing-id.txt', 'w') as f:
     f.write(f"Title ({len(title)}/30):\n{title}\n\n")
     f.write(f"Short Description ({len(short_desc)}/80):\n{short_desc}\n\n")
     f.write(f"Full Description ({len(full_desc)}/4000):\n{full_desc}\n")

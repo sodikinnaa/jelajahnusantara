@@ -4,7 +4,7 @@ This directory contains the necessary assets for the Google Play Store listing o
 
 ## Assets Status
 
-- [x] **Texts** (`listing-id.json`, `listing-id.txt`)
+- [x] **Texts** (`metadata/listing-id.json`, `metadata/listing-id.txt`)
   - Title: 17/30 chars
   - Short description: 79/80 chars
   - Full description: 1274/4000 chars
@@ -25,7 +25,7 @@ This directory contains the necessary assets for the Google Play Store listing o
   - Optional, not required.
 
 ## Upload Instructions & Validation Report
-1. **Store Listing Text**: Copy from `listing-id.txt`. Length limits validated.
+1. **Store Listing Text**: Copy from `metadata/listing-id.txt`. Length limits validated.
 2. **Graphics**: Upload `icon_512.png` and `feature_graphic.jpg`. Format, size, and dimensions validated.
 3. **Screenshots**: Upload images from `screenshots/phone`, `screenshots/tablet7`, and `screenshots/tablet10` to their respective sections in Play Console.
    * **Note**: These screenshots are exact 1080x1920 (9:16) UI renders from Flutter tests, not physical device camera captures.

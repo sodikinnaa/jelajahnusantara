@@ -1,13 +1,13 @@
 [
     {
-        "file": "listing-id.json",
+        "file": "metadata/listing-id.json",
         "provenance": "Generated text based on specs",
         "model": "Gemini 3.1 Pro",
         "size_bytes": 1593,
         "status": "ready"
     },
     {
-        "file": "listing-id.txt",
+        "file": "metadata/listing-id.txt",
         "provenance": "Generated text based on specs",
         "model": "Gemini 3.1 Pro",
         "size_bytes": 1447,

@@ -7,7 +7,7 @@ def validate_and_manifest():
     base_dir = '/home/dev/workspace/sodikin/game/store-listing'
     
     # 1. Text Assets
-    with open(f"{base_dir}/listing-id.json", 'r') as f:
+    with open(f"{base_dir}/metadata/listing-id.json", 'r') as f:
         texts = json.load(f)
         
     title = texts['title']
@@ -19,17 +19,17 @@ def validate_and_manifest():
     assert len(full) <= 4000, "Full desc too long"
     
     manifest.append({
-        "file": "listing-id.json",
+        "file": "metadata/listing-id.json",
         "provenance": "Generated text based on specs",
         "model": "Gemini 3.1 Pro",
-        "size_bytes": os.path.getsize(f"{base_dir}/listing-id.json"),
+        "size_bytes": os.path.getsize(f"{base_dir}/metadata/listing-id.json"),
         "status": "ready"
     })
     manifest.append({
-        "file": "listing-id.txt",
+        "file": "metadata/listing-id.txt",
         "provenance": "Generated text based on specs",
         "model": "Gemini 3.1 Pro",
-        "size_bytes": os.path.getsize(f"{base_dir}/listing-id.txt"),
+        "size_bytes": os.path.getsize(f"{base_dir}/metadata/listing-id.txt"),
         "status": "ready"
     })
     
@@ -97,7 +97,7 @@ def validate_and_manifest():
         screenshot_counts[sdir] = count
 
     # Write Manifest
-    with open(f"{base_dir}/manifest.json", 'w') as f:
+    with open(f"{base_dir}/metadata/manifest.json", 'w') as f:
         json.dump(manifest, f, indent=4)
         
     # Write README
@@ -107,7 +107,7 @@ This directory contains the necessary assets for the Google Play Store listing o
 
 ## Assets Status
 
-- [x] **Texts** (`listing-id.json`, `listing-id.txt`)
+- [x] **Texts** (`metadata/listing-id.json`, `metadata/listing-id.txt`)
   - Title: {len(title)}/30 chars
   - Short description: {len(short)}/80 chars
   - Full description: {len(full)}/4000 chars
@@ -128,7 +128,7 @@ This directory contains the necessary assets for the Google Play Store listing o
   - Optional, not required.
 
 ## Upload Instructions & Validation Report
-1. **Store Listing Text**: Copy from `listing-id.txt`. Length limits validated.
+1. **Store Listing Text**: Copy from `metadata/listing-id.txt`. Length limits validated.
 2. **Graphics**: Upload `icon_512.png` and `feature_graphic.jpg`. Format, size, and dimensions validated.
 3. **Screenshots**: Upload images from `screenshots/phone`, `screenshots/tablet7`, and `screenshots/tablet10` to their respective sections in Play Console.
    * **Note**: These screenshots are exact 1080x1920 (9:16) UI renders from Flutter tests, not physical device camera captures.
