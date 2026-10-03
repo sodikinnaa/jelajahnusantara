@@ -6,7 +6,7 @@
 # fixtures/apksigner/ok-*.txt   must parse to the digest in the sibling ok-*.sha256
 # fixtures/apksigner/bad-*.txt  must be rejected (non-zero exit, empty stdout)
 # Mutations of each ok-* fixture (case/colon/CRLF accepted; extra signer,
-# duplicate, truncated, non-hex, mis-grouped, relabelled rejected) are derived
+# duplicate, truncated, non-hex, mis-grouped, relabelled/unverified-scheme rejected) are derived
 # in memory below.
 set -euo pipefail
 
@@ -48,15 +48,19 @@ for f in "${ok_files[@]}"; do
   [[ "$want" =~ ^[0-9a-f]{64}$ ]] || { echo "bad expectation file for $n" >&2; exit 1; }
   src="$(cat "$f")"
   # Line carrying the certificate digest; mutations below rewrite only that line.
-  cert_line="$(grep -E "^Signer #1 certificate $d256" "$f")"
+  cert_line="$(grep -F "certificate $d256$want" "$f")"
+  [[ -n "$cert_line" ]] || { echo "no certificate digest line in $n" >&2; exit 1; }
+  other="$(rev <<<"$want")"
   upper_colon="$(tr 'a-f' 'A-F' <<<"$want" | sed -E 's/(..)/\1:/g; s/:$//')"
 
   expect_ok "$n" "$want" <"$f"
   expect_ok "$n+uppercase-colons" "$want" <<<"${src/"$want"/"$upper_colon"}"
   expect_ok "$n+crlf" "$want" < <(sed 's/$/\r/' "$f")
 
-  expect_reject "$n+second-signer" <<<"$src"$'\n'"${cert_line/\#1/\#2}"
+  expect_reject "$n+second-signer" <<<"$src"$'\n'"Signer #2 certificate $d256$other"
+  expect_reject "$n+second-digest-same-label" <<<"$src"$'\n'"${cert_line/"$want"/"$other"}"
   expect_reject "$n+duplicate-digest" <<<"$src"$'\n'"$cert_line"
+  expect_reject "$n+unverified-v3-label" < <(grep -v -F "$cert_line" "$f"; echo "V3 Signer: certificate $d256$want")
   expect_reject "$n+signer-count-2" <<<"${src/Number of signers: 1/Number of signers: 2}"$'\n'"Number of signers: 2"
   expect_reject "$n+truncated" <<<"${src/"$want"/"${want:0:63}"}"
   expect_reject "$n+non-hex" <<<"${src/"$want"/"${want:0:62}zz"}"

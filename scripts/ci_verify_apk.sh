@@ -27,7 +27,7 @@ if [[ "$pkg_line" != "$expect"* ]]; then
 fi
 
 sig="$("$bt/apksigner" verify --verbose --print-certs "$apk")"
-grep -E "Verified using|Number of signers|Signer #[0-9]+ certificate (DN|SHA-256)" <<<"$sig" || true
+grep -E "Verified using|Number of signers|Signer( #[0-9]+|:) certificate (DN|SHA-256)" <<<"$sig" || true
 if ! grep -qE 'Verified using v(2|3) scheme.*: true' <<<"$sig"; then
   echo "APK is not signed with APK Signature Scheme v2/v3" >&2
   exit 1

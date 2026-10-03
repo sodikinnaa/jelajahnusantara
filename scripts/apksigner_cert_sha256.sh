@@ -10,16 +10,22 @@ set -euo pipefail
 
 fail() { echo "apksigner cert parser: $*" >&2; exit 1; }
 
-# Known label for the certificate SHA-256 line (signer index in group 1).
-label_re='^Signer #([0-9]+) certificate SHA-256 digest: (.*)$'
+# Verified labels for the certificate SHA-256 line:
+#   legacy (build-tools <= 36): "Signer #<n> certificate SHA-256 digest: <hex>"
+#   build-tools 37.0.0 (apksigner 0.9), v2-signed APK: "V2 Signer: certificate SHA-256 digest: <hex>"
+legacy_re='^Signer #([0-9]+) certificate SHA-256 digest: (.*)$'
+bt37_re='^V2 Signer: certificate SHA-256 digest: (.*)$'
 
 digests=() signers=()
 while IFS= read -r line || [[ -n "$line" ]]; do
   line="${line%$'\r'}"
-  if [[ "$line" =~ $label_re ]]; then
+  if [[ "$line" =~ $legacy_re ]]; then
     signers+=("${BASH_REMATCH[1]}")
     digests+=("${BASH_REMATCH[2]}")
-  elif [[ "$line" =~ [Cc]ertificate.*SHA-?256 && ! "$line" =~ ^(Verified|WARNING|Signer\ #[0-9]+\ public\ key) ]]; then
+  elif [[ "$line" =~ $bt37_re ]]; then
+    signers+=(1)
+    digests+=("${BASH_REMATCH[1]}")
+  elif [[ "$line" =~ [Cc]ertificate.*SHA-?256 && ! "$line" =~ ^(Verified|WARNING) ]]; then
     # Looks like a cert digest but in a format we have not verified: refuse to guess.
     fail "unrecognised certificate digest line: $line"
   fi
